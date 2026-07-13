@@ -1,0 +1,19 @@
+
+[INFO] Computing anthropometric distances (Pose + Shape comparison)...
+[INFO] Predicted height from mesh: 180.99 cm
+[INFO] Actual height not provided. Measurements will not be normalized.
+[INFO] To enable normalization, set ACTUAL_HEIGHT_CM or use --actual_height flag
+
+[RESULTS] Anthropometric Measurements (mm):
+
+--- Pose-based Distances ---
+Method                  Acr.    Rad.   Styl.   Troc.   Iliocr.    Tib.    Mean
+----------------------------------------------------------------------
+Ours (Pose)           293.22  796.20 1318.14  290.61    212.43  182.14  515.46
+
+--- Shape-based Distances ---
+Method                   Belly    BellyS     Chest    FootKn       Hip    KneeWa    LegSid    NeckHe    WaistN      Mean
+--------------------------------------------------------------------------------
+Ours (Shape)            233.27    132.56    293.45    512.16    301.23    520.04    184.79    296.98    462.92    326.38
+
+[INFO] All results saved to scaled_anthropometric_results.json

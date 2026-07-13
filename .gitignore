@@ -1,0 +1,8 @@
+gradio_runs/
+__pycache__/
+
+# Large model and dataset artifacts
+models/smplx/
+synthetic_data_10_items/
+dataset_19k/
+dataset_19k.zip

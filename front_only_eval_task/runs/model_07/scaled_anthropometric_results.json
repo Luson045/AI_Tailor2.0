@@ -1,0 +1,28 @@
+{
+    "Pose": {
+        "Acr": 171.44,
+        "Iliocr": 78.7,
+        "Rad": 585.15,
+        "Styl": 1001.5,
+        "Tib": 142.44,
+        "Troc": 153.06,
+        "Mean": 355.38
+    },
+    "Shape": {
+        "Belly": 48.9,
+        "BellySide": 69.37,
+        "Chest": 168.94,
+        "FootKnee": 416.5,
+        "Hip": 166.83,
+        "KneeWaist": 465.64,
+        "LegSide": 65.77,
+        "NeckHead": 264.48,
+        "WaistNeck": 349.11,
+        "Mean": 223.95
+    },
+    "Height_Info": {
+        "predicted_height_cm": 151.87,
+        "actual_height_cm": -1.0,
+        "scale_factor": null
+    }
+}
