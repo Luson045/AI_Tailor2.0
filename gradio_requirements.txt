@@ -1,0 +1,10 @@
+gradio
+mediapipe
+pandas
+numpy
+torch
+smplx
+trimesh
+pyrender
+opencv-python
+openpyxl
